@@ -1,3 +1,9 @@
+// =====================================================================
+//  Exercice 2.1 — Handler de bid request OpenRTB 2.6
+//  Les commentaires "PIÈGE" signalent les subtilités volontaires.
+// =====================================================================
+ 
+// ---- Types OpenRTB 2.6 (réduits au périmètre de l'exercice) ----
 // ---- Interfaces ----
 export interface SChainNode { asi: string; sid: string; hp: number; rid?: string; }
 export interface SChain { complete: number; ver: string; nodes: SChainNode[]; }
